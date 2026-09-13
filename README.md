@@ -99,10 +99,21 @@ These are all the [Packt Publishing's free learning][packt] tutorials and course
 
 #### Fanatica
 
+- Mathematics for Game Programming and Computer Graphics
+- Game Development with Blender and Godot
+- Functional Programming in Go
+- Fundamentals for Self-Taught Programmers
+- Learn Java 12 Programming
+- Expert Python Programming - Third Edition
+- Beginning C++ Game Programming - Second Edition
+- Game Audio with FMOD and Unity
+- 2D Game Development with Unity
+- Punk Playthings: Provocations for 21st Century Game Makers
+
 ### Blender
 
-1. :o: [Blender 2.5 HOTSHOT](https://github.com/learning-game-development/learning-game-development-tools/tree/master/learning-blender/blender-25-hotshot) :rocket:
-2. :o: [Blender 2.5 Character Animation Cookbook](https://github.com/learning-game-development/learning-game-development-tools/tree/master/learning-blender/character-animation-cookbook) :rocket:
+1. :o: [Blender 2.5 HOTSHOT](https://github.com/learning-game-development/learning-blender/tree/master/packt-publishing/blender-25-hotshot) :rocket:
+2. :o: [Blender 2.5 Character Animation Cookbook](https://github.com/learning-game-development/learning-blender/tree/master/packt-publishing/character-animation-cookbook) :rocket:
 
 #### Humble Video Learning Bundle: Unlock Pro 3D Modeling Skills with Blender by Packt
 
@@ -126,7 +137,7 @@ These are all the [Packt Publishing's free learning][packt] tutorials and course
 - Geometry Nodes For Blender 4.4
 - Material Fundamentals - Procedural Textures in Blender 4.4
 - Blender and Python Scripting - A Step-by-Step Guide for Beginners
-- Blender 4.4 Foundations - Fundamental Blender Knowledge
+- :o: Blender 4.4 Foundations - Fundamental Blender Knowledge
 - Blender Geometry Nodes for Beginners - Foliage Scatter
 - 3D Trees with Blender Geometry Nodes
 - Blender Geometry Nodes - Boats
