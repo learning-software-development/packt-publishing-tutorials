@@ -33,10 +33,11 @@ These are all the [Packt Publishing's free learning][packt] tutorials and course
 
 ## :beginner: Web Development Tutorials and Courses
 
-1. :o: [WebGL Beginner's Guide](web-development-tutorials/webgl-beginners-guide)
-2. :heavy_check_mark: [Mastering Bootstrap 4](web-development-tutorials/mastering-bootstrap-4)
-3. :o: [Getting Started with Web Components](web-development-tutorials/getting-started-with-web-components)
-4. :o: [Learn Three.js - Third Edition](web-development-tutorials/learn-threejs)
+1. :o:WebGL Hotshot
+2. :o: [WebGL Beginner's Guide](web-development-tutorials/webgl-beginners-guide)
+3. :heavy_check_mark: [Mastering Bootstrap 4](web-development-tutorials/mastering-bootstrap-4)
+4. :o: [Getting Started with Web Components](web-development-tutorials/getting-started-with-web-components)
+5. :o: [Learn Three.js - Third Edition](web-development-tutorials/learn-threejs)
 
 ## :beginner: Python Tutorials and Courses
 
@@ -71,13 +72,17 @@ These are all the [Packt Publishing's free learning][packt] tutorials and course
 
 ## :beginner: :video_game: Game Development Tutorials and Courses
 
-### Unity
+### Unity Tutorials and Courses
 
-1. :o: [Unity 4 Game Development HOTSHOT](https://github.com/learning-game-development/learning-unity-game-development/tree/master/Packtpub-Unity-Tutorials) :rocket:
-2. :o: [Unity 4.x Cookbook](https://github.com/learning-game-development/learning-unity-game-development/tree/master/Packtpub-Unity-Tutorials) :rocket:
-3. :o: [Unity 5.x Cookbook](https://github.com/learning-game-development/learning-unity-game-development/tree/master/Packtpub-Unity-Tutorials) :rocket:
+1. :no_entry: Unity 4 Game Development HOTSHOT
+2. :no_entry: Unity 4.x Game AI Programming
+3. :no_entry: Unity 4.x Cookbook
+4. :o: [Building an RPG with Unity 5.x](https://github.com/learning-game-development/learning-unity-game-development/tree/master/Packtpub-Unity-Tutorials) :rocket:
+5. :o: [Learning C# by Developing Games with Unity 5.x - Second Edition](https://github.com/learning-game-development/learning-unity-game-development/tree/master/Packtpub-Unity-Tutorials) :rocket:
+6. :o: [Unity 5.x Shaders and Effects Cookbook - Second Edition](https://github.com/learning-game-development/learning-unity-game-development/tree/master/Packtpub-Unity-Tutorials) :rocket:
+7. :o: [Unity 5.x Cookbook](https://github.com/learning-game-development/learning-unity-game-development/tree/master/Packtpub-Unity-Tutorials) :rocket:
 
-#### Humble Software Bundle: Becoming a C# and Unity Game Developer by Packt
+### Humble Software Bundle: Becoming a C# and Unity Game Developer by Packt
 
 - :o: Intro to Unity - Game Development Made Easy
 - Master Unity Game Development in 30 Days - 25+ Game Projects
@@ -97,7 +102,7 @@ These are all the [Packt Publishing's free learning][packt] tutorials and course
 - :o: Game Math Foundations - Unity 6 Compatible
 - Effective Game Design Patterns - Unity 6 Compatible
 
-#### Fanatica
+### Fanatica Programming and Game Development eBooks
 
 - Mathematics for Game Programming and Computer Graphics
 - Game Development with Blender and Godot
@@ -110,12 +115,12 @@ These are all the [Packt Publishing's free learning][packt] tutorials and course
 - 2D Game Development with Unity
 - Punk Playthings: Provocations for 21st Century Game Makers
 
-### Blender
+## :Beginner: Blender Tutorials and Courses
 
 1. :o: [Blender 2.5 HOTSHOT](https://github.com/learning-game-development/learning-blender/tree/master/packt-publishing/blender-25-hotshot) :rocket:
 2. :o: [Blender 2.5 Character Animation Cookbook](https://github.com/learning-game-development/learning-blender/tree/master/packt-publishing/character-animation-cookbook) :rocket:
 
-#### Humble Video Learning Bundle: Unlock Pro 3D Modeling Skills with Blender by Packt
+### Humble Video Learning Bundle: Unlock Pro 3D Modeling Skills with Blender by Packt
 
 - The Blender 4 Ultimate Guide
 - Blender 4 - Geometry Nodes for Beginners
@@ -143,10 +148,23 @@ These are all the [Packt Publishing's free learning][packt] tutorials and course
 - Blender Geometry Nodes - Boats
 - Procedural Weapon Generation with Blender 4.4
 
-### Other
+## :beginner: Other Game Development Tutorials and Courses
 
 1. :construction: Google SketchUp for Game Design: Beginner's Guide
 2. :construction: Practical Game Design
+3. :o: Scratch 1.4: Beginner's Guide
+4. :no_entry: GameMaker Game Programming with GML
+5. :no_entry: Cocos2d-x Game Development Essentials
+6. :no_entry: Learning Game Physics with Bullet Physics and OpenGL
+7. :o: The Game Jam Survival Guide
+
+## :beginner: Learning Animation Tutorials and Courses
+
+1. :o: learning Anime Studio
+
+## :beginner: Raspberry Pi and Embedded Systems Tutorials and Courses
+
+1. :o: Raspberry Pi Projects for Kids
 
 ## :page_with_curl: License
 
