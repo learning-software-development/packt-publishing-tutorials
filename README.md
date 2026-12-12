@@ -152,7 +152,7 @@ These are all the [Packt Publishing's free learning][packt] tutorials and course
 
 1. :construction: Google SketchUp for Game Design: Beginner's Guide
 2. :construction: Practical Game Design
-3. :o: Scratch 1.4: Beginner's Guide
+3. :heavy_check_mark: Scratch 1.4: Beginner's Guide
 4. :no_entry: GameMaker Game Programming with GML
 5. :no_entry: Cocos2d-x Game Development Essentials
 6. :no_entry: Learning Game Physics with Bullet Physics and OpenGL
